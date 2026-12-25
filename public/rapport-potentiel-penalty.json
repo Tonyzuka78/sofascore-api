@@ -1,11 +1,465 @@
 {
-  "generatedAt": "24/12/2026 07:40:51",
+  "generatedAt": "25/12/2026 11:27:04",
   "note": "Historique filtré sur la ligue du match à venir (fallback automatique sur toutes compétitions si moins de 3 matchs disponibles). Jusqu'à 30 matchs stockés par équipe — ajustez le nombre pris en compte dans le dashboard.",
   "minLeagueMatches": 3,
   "maxHistory": 30,
   "stats": {
-    "totalMatchs": 0,
+    "totalMatchs": 1,
     "sansHistorique": 0
   },
-  "matchs": []
+  "matchs": [
+    {
+      "matchId": 16541571,
+      "date": "26/12/2026 09:40",
+      "league": "A-League Men",
+      "season": {
+        "name": "A-League 26/27",
+        "year": "26/27"
+      },
+      "homeTeam": "Western Sydney Wanderers",
+      "homeId": 72926,
+      "awayTeam": "Newcastle Jets",
+      "awayId": 2934,
+      "home": {
+        "teamId": 72926,
+        "teamName": "Western Sydney Wanderers",
+        "historyLeague": "A-League Men",
+        "totalInLeague": 61,
+        "totalAvailable": 30,
+        "fallback": false,
+        "history": [
+          {
+            "date": "19/12/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Brisbane Roar",
+            "hasPenalty": false
+          },
+          {
+            "date": "13/12/2026 09:00:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Wellington Phoenix",
+            "hasPenalty": false
+          },
+          {
+            "date": "05/12/2026 09:40:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Perth Glory",
+            "hasPenalty": false
+          },
+          {
+            "date": "20/11/2026 09:40:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Adelaide United",
+            "hasPenalty": true
+          },
+          {
+            "date": "07/11/2026 09:40:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Melbourne City",
+            "hasPenalty": false
+          },
+          {
+            "date": "31/10/2026 09:40:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Macarthur FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "24/10/2026 08:00:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Auckland FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "16/10/2026 11:00:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Sydney FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "25/04/2026 11:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Melbourne Victory",
+            "hasPenalty": false
+          },
+          {
+            "date": "18/04/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Wellington Phoenix",
+            "hasPenalty": false
+          },
+          {
+            "date": "11/04/2026 11:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Sydney FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "04/04/2026 10:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Melbourne City",
+            "hasPenalty": false
+          },
+          {
+            "date": "20/03/2026 09:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Adelaide United",
+            "hasPenalty": false
+          },
+          {
+            "date": "13/03/2026 09:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Brisbane Roar",
+            "hasPenalty": false
+          },
+          {
+            "date": "07/03/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Newcastle Jets",
+            "hasPenalty": false
+          },
+          {
+            "date": "28/02/2026 09:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Macarthur FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "22/02/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Central Coast Mariners",
+            "hasPenalty": false
+          },
+          {
+            "date": "13/02/2026 09:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Wellington Phoenix",
+            "hasPenalty": false
+          },
+          {
+            "date": "07/02/2026 09:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Melbourne City",
+            "hasPenalty": false
+          },
+          {
+            "date": "31/01/2026 09:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Sydney FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "25/01/2026 09:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Perth Glory",
+            "hasPenalty": false
+          },
+          {
+            "date": "17/01/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Newcastle Jets",
+            "hasPenalty": false
+          },
+          {
+            "date": "10/01/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Melbourne Victory",
+            "hasPenalty": true
+          },
+          {
+            "date": "01/01/2026 09:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Macarthur FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "27/12/2025 09:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Adelaide United",
+            "hasPenalty": true
+          },
+          {
+            "date": "19/12/2025 10:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Auckland FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "13/12/2025 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Brisbane Roar",
+            "hasPenalty": false
+          },
+          {
+            "date": "05/12/2025 11:45:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Perth Glory",
+            "hasPenalty": false
+          },
+          {
+            "date": "29/11/2025 09:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Sydney FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "22/11/2025 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Central Coast Mariners",
+            "hasPenalty": true
+          }
+        ]
+      },
+      "away": {
+        "teamId": 2934,
+        "teamName": "Newcastle Jets",
+        "historyLeague": "A-League Men",
+        "totalInLeague": 60,
+        "totalAvailable": 30,
+        "fallback": false,
+        "history": [
+          {
+            "date": "20/12/2026 09:00:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Adelaide United",
+            "hasPenalty": true
+          },
+          {
+            "date": "12/12/2026 09:40:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Melbourne Victory",
+            "hasPenalty": false
+          },
+          {
+            "date": "07/11/2026 11:45:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Perth Glory",
+            "hasPenalty": false
+          },
+          {
+            "date": "31/10/2026 05:00:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Wellington Phoenix",
+            "hasPenalty": false
+          },
+          {
+            "date": "24/10/2026 06:00:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Macarthur FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "17/10/2026 10:40:00",
+            "league": "A-League Men",
+            "season": "A-League 26/27",
+            "opponent": "Central Coast Mariners",
+            "hasPenalty": true
+          },
+          {
+            "date": "16/05/2026 11:40:00",
+            "league": "A-League Men, Playoffs",
+            "season": "A-League 25/26",
+            "opponent": "Sydney FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "09/05/2026 11:40:00",
+            "league": "A-League Men, Playoffs",
+            "season": "A-League 25/26",
+            "opponent": "Sydney FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "25/04/2026 09:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Central Coast Mariners",
+            "hasPenalty": false
+          },
+          {
+            "date": "17/04/2026 11:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Melbourne Victory",
+            "hasPenalty": true
+          },
+          {
+            "date": "11/04/2026 09:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Adelaide United",
+            "hasPenalty": false
+          },
+          {
+            "date": "02/04/2026 10:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Macarthur FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "22/03/2026 05:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Sydney FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "14/03/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Auckland FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "07/03/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Western Sydney Wanderers",
+            "hasPenalty": false
+          },
+          {
+            "date": "28/02/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Central Coast Mariners",
+            "hasPenalty": false
+          },
+          {
+            "date": "22/02/2026 08:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Macarthur FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "13/02/2026 11:45:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Perth Glory",
+            "hasPenalty": false
+          },
+          {
+            "date": "08/02/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Adelaide United",
+            "hasPenalty": false
+          },
+          {
+            "date": "31/01/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Brisbane Roar",
+            "hasPenalty": true
+          },
+          {
+            "date": "23/01/2026 09:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Wellington Phoenix",
+            "hasPenalty": false
+          },
+          {
+            "date": "17/01/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Western Sydney Wanderers",
+            "hasPenalty": false
+          },
+          {
+            "date": "11/01/2026 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Melbourne City",
+            "hasPenalty": false
+          },
+          {
+            "date": "01/01/2026 05:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Auckland FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "26/12/2025 09:35:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Macarthur FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "20/12/2025 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Sydney FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "14/12/2025 03:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Wellington Phoenix",
+            "hasPenalty": false
+          },
+          {
+            "date": "06/12/2025 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Melbourne City",
+            "hasPenalty": false
+          },
+          {
+            "date": "30/11/2025 03:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Auckland FC",
+            "hasPenalty": false
+          },
+          {
+            "date": "23/11/2025 07:00:00",
+            "league": "A-League Men",
+            "season": "A-League 25/26",
+            "opponent": "Perth Glory",
+            "hasPenalty": true
+          }
+        ]
+      }
+    }
+  ]
 }
