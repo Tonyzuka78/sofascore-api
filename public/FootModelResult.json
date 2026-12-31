@@ -8,50 +8,50 @@
     "bestBets": [
       {
         "bet": "Over 1.5",
-        "probability": 68.6,
+        "probability": 68.5,
         "fairOdds": 1.46,
         "confidence": "GOOD"
       },
       {
         "bet": "Home or Draw",
-        "probability": 67.5,
-        "fairOdds": 1.48,
+        "probability": 67.2,
+        "fairOdds": 1.49,
         "confidence": "GOOD"
       },
       {
         "bet": "Away or Draw",
-        "probability": 60.3,
-        "fairOdds": 1.66,
+        "probability": 60.7,
+        "fairOdds": 1.65,
         "confidence": "GOOD"
       }
     ],
     "probabilities": {
-      "homeWin": 39.6,
+      "homeWin": 39.3,
       "draw": 27.9,
-      "awayWin": 32.4,
-      "homeWinOrDraw": 67.5,
-      "awayWinOrDraw": 60.3,
-      "homeWinOrDraw15": 46.4,
-      "awayWinOrDraw15": 40.6,
-      "over15": 68.6,
-      "over25": 42.3,
-      "homeOver05": 71.6,
-      "awayOver05": 67.1,
-      "homeOver15": 35.9,
-      "awayOver15": 30.5,
-      "homeOver25": 13.3,
-      "awayOver25": 10.2,
-      "btts": 48.1,
-      "bttsNo": 51.8,
-      "homeCleanSheet": 32.9,
-      "awayCleanSheet": 28.4
+      "awayWin": 32.7,
+      "homeWinOrDraw": 67.2,
+      "awayWinOrDraw": 60.7,
+      "homeWinOrDraw15": 46.1,
+      "awayWinOrDraw15": 40.8,
+      "over15": 68.5,
+      "over25": 42.1,
+      "homeOver05": 71.3,
+      "awayOver05": 67.2,
+      "homeOver15": 35.6,
+      "awayOver15": 30.7,
+      "homeOver25": 13.2,
+      "awayOver25": 10.3,
+      "btts": 48,
+      "bttsNo": 51.9,
+      "homeCleanSheet": 32.7,
+      "awayCleanSheet": 28.6
     },
     "mostLikelyScore": "1-1",
-    "scoreProbability": 13.1,
+    "scoreProbability": 13.2,
     "topScores": [
       {
         "score": "1-1",
-        "probability": 13.1
+        "probability": 13.2
       },
       {
         "score": "1-0",
@@ -59,13 +59,13 @@
       },
       {
         "score": "0-1",
-        "probability": 10.3
+        "probability": 10.4
       }
     ],
     "fairOdds": {
-      "home": "2.52",
-      "draw": "3.59",
-      "away": "3.08"
+      "home": "2.54",
+      "draw": "3.58",
+      "away": "3.06"
     },
     "indicators": {
       "home": {
@@ -419,16 +419,3922 @@
         ]
       },
       "model": {
-        "lambdaHome": 1.26,
-        "lambdaAway": 1.11,
-        "homeAttack": 0.87,
+        "lambdaHome": 1.25,
+        "lambdaAway": 1.12,
+        "homeAttack": 0.86,
         "homeDefense": 1.02,
         "awayAttack": 0.77,
-        "awayDefense": 0.95,
+        "awayDefense": 0.94,
         "rho": -0.005,
         "leagueBaseline": {
-          "homeGoals": 1.54,
-          "awayGoals": 1.42
+          "homeGoals": 1.55,
+          "awayGoals": 1.41
+        }
+      }
+    }
+  },
+  {
+    "match": "Cardiff Met FC vs Barry Town",
+    "matchId": "16435166",
+    "homeTeam": "Cardiff Met FC",
+    "awayTeam": "Barry Town",
+    "season": "Cymru Premier 26/27",
+    "bestBets": [
+      {
+        "bet": "Over 1.5",
+        "probability": 91.7,
+        "fairOdds": 1.09,
+        "confidence": "ELITE"
+      },
+      {
+        "bet": "Over 2.5",
+        "probability": 82,
+        "fairOdds": 1.22,
+        "confidence": "ELITE"
+      },
+      {
+        "bet": "BTTS",
+        "probability": 76.5,
+        "fairOdds": 1.31,
+        "confidence": "STRONG"
+      }
+    ],
+    "probabilities": {
+      "homeWin": 21.9,
+      "draw": 16.8,
+      "awayWin": 58,
+      "homeWinOrDraw": 38.7,
+      "awayWinOrDraw": 74.7,
+      "homeWinOrDraw15": 36.3,
+      "awayWinOrDraw15": 71.3,
+      "over15": 91.7,
+      "over25": 82,
+      "homeOver05": 80.8,
+      "awayOver05": 91.4,
+      "homeOver15": 52.1,
+      "awayOver15": 75.9,
+      "homeOver25": 26.2,
+      "awayOver25": 53.2,
+      "btts": 76.5,
+      "bttsNo": 20.2,
+      "homeCleanSheet": 5.3,
+      "awayCleanSheet": 15.8
+    },
+    "mostLikelyScore": "1-2",
+    "scoreProbability": 6.8,
+    "topScores": [
+      {
+        "score": "1-2",
+        "probability": 6.8
+      },
+      {
+        "score": "1-3",
+        "probability": 6.6
+      },
+      {
+        "score": "2-2",
+        "probability": 6.1
+      }
+    ],
+    "fairOdds": {
+      "home": "4.56",
+      "draw": "5.97",
+      "away": "1.72"
+    },
+    "indicators": {
+      "home": {
+        "mainLeague": "cymru premier",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 1.8,
+        "concededHome": 2.2,
+        "scoredAway": 1.8,
+        "concededAway": 0.5,
+        "drawRate": 0.2,
+        "goals_history": [
+          {
+            "date": "26/12/2026 15:30:00",
+            "value": 3
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "04/12/2026 20:47:00",
+            "value": 1
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "31/10/2026 13:30:00",
+            "value": 0
+          },
+          {
+            "date": "23/10/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "29/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 5
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "15/08/2026 13:30:00",
+            "value": 0
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 2
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "26/12/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "04/12/2026 20:47:00",
+            "value": 0
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "31/10/2026 13:30:00",
+            "value": 5
+          },
+          {
+            "date": "23/10/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "29/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 5
+          },
+          {
+            "date": "15/08/2026 13:30:00",
+            "value": 1
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 0
+          }
+        ]
+      },
+      "away": {
+        "mainLeague": "cymru premier",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 1.9,
+        "concededHome": 1.7,
+        "scoredAway": 2,
+        "concededAway": 1.7,
+        "drawRate": 0.25,
+        "goals_history": [
+          {
+            "date": "26/12/2026 13:00:00",
+            "value": 0
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "05/12/2026 18:15:00",
+            "value": 1
+          },
+          {
+            "date": "28/11/2026 13:32:00",
+            "value": 2
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "30/10/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "24/10/2026 18:15:00",
+            "value": 1
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "05/09/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 4
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "15/08/2026 13:30:00",
+            "value": 1
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 3
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "26/12/2026 13:00:00",
+            "value": 2
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "05/12/2026 18:15:00",
+            "value": 1
+          },
+          {
+            "date": "28/11/2026 13:32:00",
+            "value": 2
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "30/10/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "24/10/2026 18:15:00",
+            "value": 3
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 4
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 5
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "05/09/2026 18:15:00",
+            "value": 1
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "15/08/2026 13:30:00",
+            "value": 0
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 2
+          }
+        ]
+      },
+      "model": {
+        "lambdaHome": 1.81,
+        "lambdaAway": 2.94,
+        "homeAttack": 1.07,
+        "homeDefense": 1.47,
+        "awayAttack": 1.34,
+        "awayDefense": 1.01,
+        "rho": -0.005,
+        "leagueBaseline": {
+          "homeGoals": 1.69,
+          "awayGoals": 1.5
+        }
+      }
+    }
+  },
+  {
+    "match": "Airbus UK Broughton vs Connah's Quay Nomads",
+    "matchId": "16435168",
+    "homeTeam": "Airbus UK Broughton",
+    "awayTeam": "Connah's Quay Nomads",
+    "season": "Cymru Premier 26/27",
+    "bestBets": [
+      {
+        "bet": "Over 1.5",
+        "probability": 82.6,
+        "fairOdds": 1.21,
+        "confidence": "ELITE"
+      },
+      {
+        "bet": "Away or Draw",
+        "probability": 68.9,
+        "fairOdds": 1.45,
+        "confidence": "GOOD"
+      },
+      {
+        "bet": "BTTS",
+        "probability": 62.9,
+        "fairOdds": 1.59,
+        "confidence": "GOOD"
+      }
+    ],
+    "probabilities": {
+      "homeWin": 30.8,
+      "draw": 23.1,
+      "awayWin": 45.8,
+      "homeWinOrDraw": 53.9,
+      "awayWinOrDraw": 68.9,
+      "homeWinOrDraw15": 44,
+      "awayWinOrDraw15": 57.6,
+      "over15": 82.6,
+      "over25": 61.7,
+      "homeOver05": 75.6,
+      "awayOver05": 82.8,
+      "homeOver15": 41.4,
+      "awayOver15": 52.8,
+      "homeOver25": 17,
+      "awayOver25": 26.1,
+      "btts": 62.9,
+      "bttsNo": 36.8,
+      "homeCleanSheet": 16.9,
+      "awayCleanSheet": 24.1
+    },
+    "mostLikelyScore": "1-1",
+    "scoreProbability": 10.4,
+    "topScores": [
+      {
+        "score": "1-1",
+        "probability": 10.4
+      },
+      {
+        "score": "1-2",
+        "probability": 9.2
+      },
+      {
+        "score": "2-1",
+        "probability": 7.3
+      }
+    ],
+    "fairOdds": {
+      "home": "3.25",
+      "draw": "4.32",
+      "away": "2.18"
+    },
+    "indicators": {
+      "home": {
+        "mainLeague": "cymru premier",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 2.4,
+        "concededHome": 1.4,
+        "scoredAway": 1.6,
+        "concededAway": 1.8,
+        "drawRate": 0.05,
+        "goals_history": [
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "05/12/2026 18:15:00",
+            "value": 1
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "30/10/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "23/10/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 3
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 6
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "01/08/2026 15:30:00",
+            "value": 1
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "05/12/2026 18:15:00",
+            "value": 1
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "30/10/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "23/10/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "01/08/2026 15:30:00",
+            "value": 0
+          }
+        ]
+      },
+      "away": {
+        "mainLeague": "cymru premier",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 2.3,
+        "concededHome": 0.4,
+        "scoredAway": 1.9,
+        "concededAway": 1,
+        "drawRate": 0.1,
+        "goals_history": [
+          {
+            "date": "26/12/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "04/12/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "06/11/2026 21:00:00",
+            "value": 2
+          },
+          {
+            "date": "31/10/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "24/10/2026 13:30:00",
+            "value": 2
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 4
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "12/09/2026 18:30:00",
+            "value": 1
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "22/08/2026 13:30:00",
+            "value": 2
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 6
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 3
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "26/12/2026 15:30:00",
+            "value": 3
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "04/12/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "06/11/2026 21:00:00",
+            "value": 0
+          },
+          {
+            "date": "31/10/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "24/10/2026 13:30:00",
+            "value": 0
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "12/09/2026 18:30:00",
+            "value": 2
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "22/08/2026 13:30:00",
+            "value": 0
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 1
+          }
+        ]
+      },
+      "model": {
+        "lambdaHome": 1.42,
+        "lambdaAway": 1.78,
+        "homeAttack": 1.42,
+        "homeDefense": 0.94,
+        "awayAttack": 1.27,
+        "awayDefense": 0.59,
+        "rho": -0.005,
+        "leagueBaseline": {
+          "homeGoals": 1.69,
+          "awayGoals": 1.5
+        }
+      }
+    }
+  },
+  {
+    "match": "The New Saints vs Holywell Town",
+    "matchId": "16435174",
+    "homeTeam": "The New Saints",
+    "awayTeam": "Holywell Town",
+    "season": "Cymru Premier 26/27",
+    "bestBets": [
+      {
+        "bet": "Home or Draw",
+        "probability": 87.8,
+        "fairOdds": 1.14,
+        "confidence": "ELITE"
+      },
+      {
+        "bet": "Home Win",
+        "probability": 83.7,
+        "fairOdds": 1.19,
+        "confidence": "ELITE"
+      },
+      {
+        "bet": "Over 1.5",
+        "probability": 82.3,
+        "fairOdds": 1.22,
+        "confidence": "ELITE"
+      }
+    ],
+    "probabilities": {
+      "homeWin": 83.7,
+      "draw": 4.1,
+      "awayWin": 1.1,
+      "homeWinOrDraw": 87.8,
+      "awayWinOrDraw": 5.2,
+      "homeWinOrDraw15": 81.6,
+      "awayWinOrDraw15": 3.5,
+      "over15": 82.3,
+      "over25": 70.3,
+      "homeOver05": 87.1,
+      "awayOver05": 28.7,
+      "homeOver15": 79.8,
+      "awayOver15": 5.2,
+      "homeOver25": 65.1,
+      "awayOver25": 0.7,
+      "btts": 28.1,
+      "bttsNo": 60.9,
+      "homeCleanSheet": 60.3,
+      "awayCleanSheet": 1.8
+    },
+    "mostLikelyScore": "3-0",
+    "scoreProbability": 13.2,
+    "topScores": [
+      {
+        "score": "3-0",
+        "probability": 13.2
+      },
+      {
+        "score": "4-0",
+        "probability": 13.2
+      },
+      {
+        "score": "5-0",
+        "probability": 10.6
+      }
+    ],
+    "fairOdds": {
+      "home": "1.19",
+      "draw": "24.47",
+      "away": "88.33"
+    },
+    "indicators": {
+      "home": {
+        "mainLeague": "cymru premier",
+        "sampleSize": 20,
+        "homeSample": 11,
+        "awaySample": 9,
+        "scoredHome": 3.727272727272727,
+        "concededHome": 0.36363636363636365,
+        "scoredAway": 3.4444444444444446,
+        "concededAway": 0.5555555555555556,
+        "drawRate": 0.05,
+        "goals_history": [
+          {
+            "date": "26/12/2026 15:30:00",
+            "value": 3
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "05/12/2026 18:15:00",
+            "value": 4
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "31/10/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "23/10/2026 20:45:00",
+            "value": 9
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 6
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 9
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 3
+          },
+          {
+            "date": "19/09/2026 18:30:00",
+            "value": 2
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 5
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "05/09/2026 18:15:00",
+            "value": 1
+          },
+          {
+            "date": "31/08/2026 16:00:00",
+            "value": 3
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 5
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 5
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 2
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "26/12/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "05/12/2026 18:15:00",
+            "value": 2
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "31/10/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "23/10/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "19/09/2026 18:30:00",
+            "value": 1
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "05/09/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "31/08/2026 16:00:00",
+            "value": 2
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 0
+          }
+        ]
+      },
+      "away": {
+        "mainLeague": "cymru premier",
+        "sampleSize": 20,
+        "homeSample": 11,
+        "awaySample": 9,
+        "scoredHome": 1.0909090909090908,
+        "concededHome": 3.090909090909091,
+        "scoredAway": 0.7777777777777778,
+        "concededAway": 2.888888888888889,
+        "drawRate": 0.15,
+        "goals_history": [
+          {
+            "date": "26/12/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "09/12/2026 20:47:00",
+            "value": 1
+          },
+          {
+            "date": "04/12/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "24/11/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "30/10/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 1
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "26/12/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "09/12/2026 20:47:00",
+            "value": 1
+          },
+          {
+            "date": "04/12/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "24/11/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "30/10/2026 20:45:00",
+            "value": 5
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 6
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 5
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 6
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 5
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 3
+          }
+        ]
+      },
+      "model": {
+        "lambdaHome": 4,
+        "lambdaAway": 0.39,
+        "homeAttack": 1.8,
+        "homeDefense": 0.5,
+        "awayAttack": 0.52,
+        "awayDefense": 1.71,
+        "rho": -0.005,
+        "leagueBaseline": {
+          "homeGoals": 1.69,
+          "awayGoals": 1.5
+        }
+      }
+    }
+  },
+  {
+    "match": "Al-Ettifaq vs Al-Fayha",
+    "matchId": "17530852",
+    "homeTeam": "Al-Ettifaq",
+    "awayTeam": "Al-Fayha",
+    "season": "Saudi Pro League 26/27",
+    "bestBets": [
+      {
+        "bet": "Home or Draw",
+        "probability": 68.8,
+        "fairOdds": 1.45,
+        "confidence": "GOOD"
+      },
+      {
+        "bet": "Over 1.5",
+        "probability": 63.6,
+        "fairOdds": 1.57,
+        "confidence": "GOOD"
+      },
+      {
+        "bet": "Away or Draw",
+        "probability": 60.7,
+        "fairOdds": 1.65,
+        "confidence": "GOOD"
+      }
+    ],
+    "probabilities": {
+      "homeWin": 39.3,
+      "draw": 29.5,
+      "awayWin": 31.2,
+      "homeWinOrDraw": 68.8,
+      "awayWinOrDraw": 60.7,
+      "homeWinOrDraw15": 43.9,
+      "awayWinOrDraw15": 37.6,
+      "over15": 63.6,
+      "over25": 36.6,
+      "homeOver05": 68.6,
+      "awayOver05": 63.2,
+      "homeOver15": 32.3,
+      "awayOver15": 26.4,
+      "homeOver25": 11.2,
+      "awayOver25": 8,
+      "btts": 43.5,
+      "bttsNo": 56.5,
+      "homeCleanSheet": 36.8,
+      "awayCleanSheet": 31.3
+    },
+    "mostLikelyScore": "1-1",
+    "scoreProbability": 13.4,
+    "topScores": [
+      {
+        "score": "1-1",
+        "probability": 13.4
+      },
+      {
+        "score": "1-0",
+        "probability": 13.3
+      },
+      {
+        "score": "0-0",
+        "probability": 11.6
+      }
+    ],
+    "fairOdds": {
+      "home": "2.54",
+      "draw": "3.39",
+      "away": "3.21"
+    },
+    "indicators": {
+      "home": {
+        "mainLeague": "saudi pro league",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 1.2,
+        "concededHome": 2,
+        "scoredAway": 1.7,
+        "concededAway": 0.9,
+        "drawRate": 0.3,
+        "goals_history": [
+          {
+            "date": "15/12/2026 18:00:00",
+            "value": 1
+          },
+          {
+            "date": "12/12/2026 15:25:00",
+            "value": 2
+          },
+          {
+            "date": "03/12/2026 15:40:00",
+            "value": 0
+          },
+          {
+            "date": "28/11/2026 15:20:00",
+            "value": 1
+          },
+          {
+            "date": "31/10/2026 14:30:00",
+            "value": 1
+          },
+          {
+            "date": "24/10/2026 17:05:00",
+            "value": 3
+          },
+          {
+            "date": "20/10/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "17/10/2026 17:40:00",
+            "value": 1
+          },
+          {
+            "date": "10/10/2026 16:55:00",
+            "value": 1
+          },
+          {
+            "date": "11/09/2026 17:25:00",
+            "value": 3
+          },
+          {
+            "date": "08/09/2026 17:30:00",
+            "value": 0
+          },
+          {
+            "date": "04/09/2026 18:00:00",
+            "value": 1
+          },
+          {
+            "date": "29/08/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "25/08/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "22/08/2026 17:45:00",
+            "value": 1
+          },
+          {
+            "date": "14/08/2026 20:00:00",
+            "value": 4
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "14/05/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "09/05/2026 17:55:00",
+            "value": 5
+          },
+          {
+            "date": "04/05/2026 20:00:00",
+            "value": 0
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "15/12/2026 18:00:00",
+            "value": 3
+          },
+          {
+            "date": "12/12/2026 15:25:00",
+            "value": 1
+          },
+          {
+            "date": "03/12/2026 15:40:00",
+            "value": 1
+          },
+          {
+            "date": "28/11/2026 15:20:00",
+            "value": 3
+          },
+          {
+            "date": "31/10/2026 14:30:00",
+            "value": 1
+          },
+          {
+            "date": "24/10/2026 17:05:00",
+            "value": 0
+          },
+          {
+            "date": "20/10/2026 20:00:00",
+            "value": 4
+          },
+          {
+            "date": "17/10/2026 17:40:00",
+            "value": 0
+          },
+          {
+            "date": "10/10/2026 16:55:00",
+            "value": 1
+          },
+          {
+            "date": "11/09/2026 17:25:00",
+            "value": 3
+          },
+          {
+            "date": "08/09/2026 17:30:00",
+            "value": 0
+          },
+          {
+            "date": "04/09/2026 18:00:00",
+            "value": 0
+          },
+          {
+            "date": "29/08/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "25/08/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "22/08/2026 17:45:00",
+            "value": 0
+          },
+          {
+            "date": "14/08/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "14/05/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "09/05/2026 17:55:00",
+            "value": 0
+          },
+          {
+            "date": "04/05/2026 20:00:00",
+            "value": 0
+          }
+        ]
+      },
+      "away": {
+        "mainLeague": "saudi pro league",
+        "sampleSize": 20,
+        "homeSample": 11,
+        "awaySample": 9,
+        "scoredHome": 2,
+        "concededHome": 2,
+        "scoredAway": 0.5555555555555556,
+        "concededAway": 1.5555555555555556,
+        "drawRate": 0.3,
+        "goals_history": [
+          {
+            "date": "16/12/2026 17:00:00",
+            "value": 2
+          },
+          {
+            "date": "10/12/2026 18:30:00",
+            "value": 1
+          },
+          {
+            "date": "05/12/2026 13:15:00",
+            "value": 3
+          },
+          {
+            "date": "27/11/2026 15:20:00",
+            "value": 0
+          },
+          {
+            "date": "31/10/2026 15:55:00",
+            "value": 4
+          },
+          {
+            "date": "22/10/2026 15:40:00",
+            "value": 2
+          },
+          {
+            "date": "19/10/2026 17:05:00",
+            "value": 2
+          },
+          {
+            "date": "15/10/2026 16:50:00",
+            "value": 0
+          },
+          {
+            "date": "11/10/2026 15:40:00",
+            "value": 1
+          },
+          {
+            "date": "12/09/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "08/09/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "03/09/2026 17:55:00",
+            "value": 2
+          },
+          {
+            "date": "28/08/2026 18:00:00",
+            "value": 3
+          },
+          {
+            "date": "25/08/2026 18:10:00",
+            "value": 0
+          },
+          {
+            "date": "20/08/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "14/08/2026 18:50:00",
+            "value": 1
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "15/05/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "09/05/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "04/05/2026 18:10:00",
+            "value": 4
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "16/12/2026 17:00:00",
+            "value": 4
+          },
+          {
+            "date": "10/12/2026 18:30:00",
+            "value": 1
+          },
+          {
+            "date": "05/12/2026 13:15:00",
+            "value": 1
+          },
+          {
+            "date": "27/11/2026 15:20:00",
+            "value": 2
+          },
+          {
+            "date": "31/10/2026 15:55:00",
+            "value": 1
+          },
+          {
+            "date": "22/10/2026 15:40:00",
+            "value": 2
+          },
+          {
+            "date": "19/10/2026 17:05:00",
+            "value": 3
+          },
+          {
+            "date": "15/10/2026 16:50:00",
+            "value": 2
+          },
+          {
+            "date": "11/10/2026 15:40:00",
+            "value": 1
+          },
+          {
+            "date": "12/09/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "08/09/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "03/09/2026 17:55:00",
+            "value": 2
+          },
+          {
+            "date": "28/08/2026 18:00:00",
+            "value": 2
+          },
+          {
+            "date": "25/08/2026 18:10:00",
+            "value": 0
+          },
+          {
+            "date": "20/08/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "14/08/2026 18:50:00",
+            "value": 2
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "15/05/2026 18:15:00",
+            "value": 3
+          },
+          {
+            "date": "09/05/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "04/05/2026 18:10:00",
+            "value": 2
+          }
+        ]
+      },
+      "model": {
+        "lambdaHome": 1.16,
+        "lambdaAway": 1,
+        "homeAttack": 0.75,
+        "homeDefense": 1.4,
+        "awayAttack": 0.5,
+        "awayDefense": 0.97,
+        "rho": -0.005,
+        "leagueBaseline": {
+          "homeGoals": 1.61,
+          "awayGoals": 1.43
+        }
+      }
+    }
+  },
+  {
+    "match": "Ammanford vs Trefelin FC",
+    "matchId": "16435167",
+    "homeTeam": "Ammanford",
+    "awayTeam": "Trefelin FC",
+    "season": "Cymru Premier 26/27",
+    "bestBets": [
+      {
+        "bet": "Over 1.5",
+        "probability": 73,
+        "fairOdds": 1.37,
+        "confidence": "STRONG"
+      },
+      {
+        "bet": "Away or Draw",
+        "probability": 65.3,
+        "fairOdds": 1.53,
+        "confidence": "GOOD"
+      },
+      {
+        "bet": "Home or Draw",
+        "probability": 61.2,
+        "fairOdds": 1.63,
+        "confidence": "GOOD"
+      }
+    ],
+    "probabilities": {
+      "homeWin": 34.6,
+      "draw": 26.6,
+      "awayWin": 38.7,
+      "homeWinOrDraw": 61.2,
+      "awayWinOrDraw": 65.3,
+      "homeWinOrDraw15": 44.3,
+      "awayWinOrDraw15": 47.7,
+      "over15": 73,
+      "over25": 47.8,
+      "homeOver05": 71.3,
+      "awayOver05": 73.7,
+      "homeOver15": 35.5,
+      "awayOver15": 38.6,
+      "homeOver25": 13.1,
+      "awayOver25": 15.1,
+      "btts": 52.6,
+      "bttsNo": 47.3,
+      "homeCleanSheet": 26.2,
+      "awayCleanSheet": 28.6
+    },
+    "mostLikelyScore": "1-1",
+    "scoreProbability": 12.6,
+    "topScores": [
+      {
+        "score": "1-1",
+        "probability": 12.6
+      },
+      {
+        "score": "0-1",
+        "probability": 10
+      },
+      {
+        "score": "1-0",
+        "probability": 9.3
+      }
+    ],
+    "fairOdds": {
+      "home": "2.89",
+      "draw": "3.76",
+      "away": "2.58"
+    },
+    "indicators": {
+      "home": {
+        "mainLeague": "cymru premier",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 0.8,
+        "concededHome": 2.5,
+        "scoredAway": 0.6,
+        "concededAway": 3,
+        "drawRate": 0.15,
+        "goals_history": [
+          {
+            "date": "26/12/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "05/12/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "30/10/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "23/10/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "22/08/2026 13:30:00",
+            "value": 0
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 2
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "26/12/2026 15:30:00",
+            "value": 4
+          },
+          {
+            "date": "18/12/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "05/12/2026 18:15:00",
+            "value": 1
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "30/10/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "23/10/2026 20:45:00",
+            "value": 9
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 3
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 5
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 5
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 5
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "22/08/2026 13:30:00",
+            "value": 2
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 2
+          }
+        ]
+      },
+      "away": {
+        "mainLeague": "cymru premier",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 0.4,
+        "concededHome": 2.2,
+        "scoredAway": 0.8,
+        "concededAway": 2.5,
+        "drawRate": 0.15,
+        "goals_history": [
+          {
+            "date": "26/12/2026 13:45:00",
+            "value": 1
+          },
+          {
+            "date": "18/12/2026 20:47:00",
+            "value": 1
+          },
+          {
+            "date": "04/12/2026 20:47:00",
+            "value": 0
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "30/10/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "23/10/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 0
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 0
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 0
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "26/12/2026 13:45:00",
+            "value": 2
+          },
+          {
+            "date": "18/12/2026 20:47:00",
+            "value": 3
+          },
+          {
+            "date": "04/12/2026 20:47:00",
+            "value": 1
+          },
+          {
+            "date": "27/11/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "20/11/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "06/11/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "30/10/2026 20:45:00",
+            "value": 3
+          },
+          {
+            "date": "23/10/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "09/10/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "03/10/2026 15:30:00",
+            "value": 3
+          },
+          {
+            "date": "26/09/2026 15:30:00",
+            "value": 3
+          },
+          {
+            "date": "18/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "15/09/2026 20:45:00",
+            "value": 4
+          },
+          {
+            "date": "11/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "04/09/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "31/08/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "28/08/2026 20:45:00",
+            "value": 1
+          },
+          {
+            "date": "21/08/2026 20:45:00",
+            "value": 2
+          },
+          {
+            "date": "14/08/2026 20:45:00",
+            "value": 6
+          },
+          {
+            "date": "07/08/2026 20:45:00",
+            "value": 4
+          }
+        ]
+      },
+      "model": {
+        "lambdaHome": 1.25,
+        "lambdaAway": 1.34,
+        "homeAttack": 0.5,
+        "homeDefense": 1.67,
+        "awayAttack": 0.53,
+        "awayDefense": 1.48,
+        "rho": -0.005,
+        "leagueBaseline": {
+          "homeGoals": 1.69,
+          "awayGoals": 1.5
+        }
+      }
+    }
+  },
+  {
+    "match": "Al-Kholood vs Al-Hazem",
+    "matchId": "17528445",
+    "homeTeam": "Al-Kholood",
+    "awayTeam": "Al-Hazem",
+    "season": "Saudi Pro League 26/27",
+    "bestBets": [
+      {
+        "bet": "Over 1.5",
+        "probability": 86.3,
+        "fairOdds": 1.16,
+        "confidence": "ELITE"
+      },
+      {
+        "bet": "BTTS",
+        "probability": 68.1,
+        "fairOdds": 1.47,
+        "confidence": "GOOD"
+      },
+      {
+        "bet": "Over 2.5",
+        "probability": 68,
+        "fairOdds": 1.47,
+        "confidence": "GOOD"
+      }
+    ],
+    "probabilities": {
+      "homeWin": 34.4,
+      "draw": 22.2,
+      "awayWin": 42.9,
+      "homeWinOrDraw": 56.6,
+      "awayWinOrDraw": 65.1,
+      "homeWinOrDraw15": 48.8,
+      "awayWinOrDraw15": 56.7,
+      "over15": 86.3,
+      "over25": 68,
+      "homeOver05": 80.5,
+      "awayOver05": 84.1,
+      "homeOver15": 49,
+      "awayOver15": 55.4,
+      "homeOver25": 22.9,
+      "awayOver25": 28.5,
+      "btts": 68.1,
+      "bttsNo": 31.4,
+      "homeCleanSheet": 15.4,
+      "awayCleanSheet": 19
+    },
+    "mostLikelyScore": "1-1",
+    "scoreProbability": 9.1,
+    "topScores": [
+      {
+        "score": "1-1",
+        "probability": 9.1
+      },
+      {
+        "score": "1-2",
+        "probability": 8.5
+      },
+      {
+        "score": "2-1",
+        "probability": 7.5
+      }
+    ],
+    "fairOdds": {
+      "home": "2.90",
+      "draw": "4.51",
+      "away": "2.33"
+    },
+    "indicators": {
+      "home": {
+        "mainLeague": "saudi pro league",
+        "sampleSize": 20,
+        "homeSample": 9,
+        "awaySample": 11,
+        "scoredHome": 1.3333333333333333,
+        "concededHome": 1.6666666666666667,
+        "scoredAway": 1.3636363636363635,
+        "concededAway": 1.8181818181818181,
+        "drawRate": 0.4,
+        "goals_history": [
+          {
+            "date": "16/12/2026 15:30:00",
+            "value": 2
+          },
+          {
+            "date": "11/12/2026 15:50:00",
+            "value": 2
+          },
+          {
+            "date": "07/12/2026 14:40:00",
+            "value": 1
+          },
+          {
+            "date": "04/12/2026 13:40:00",
+            "value": 3
+          },
+          {
+            "date": "27/11/2026 13:15:00",
+            "value": 2
+          },
+          {
+            "date": "29/10/2026 19:00:00",
+            "value": 3
+          },
+          {
+            "date": "24/10/2026 17:05:00",
+            "value": 0
+          },
+          {
+            "date": "15/10/2026 15:40:00",
+            "value": 2
+          },
+          {
+            "date": "09/10/2026 15:50:00",
+            "value": 0
+          },
+          {
+            "date": "13/09/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "09/09/2026 17:55:00",
+            "value": 2
+          },
+          {
+            "date": "03/09/2026 17:55:00",
+            "value": 2
+          },
+          {
+            "date": "29/08/2026 18:05:00",
+            "value": 3
+          },
+          {
+            "date": "26/08/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "22/08/2026 18:10:00",
+            "value": 3
+          },
+          {
+            "date": "15/08/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "16/05/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "12/05/2026 18:20:00",
+            "value": 0
+          },
+          {
+            "date": "04/05/2026 20:00:00",
+            "value": 0
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "16/12/2026 15:30:00",
+            "value": 1
+          },
+          {
+            "date": "11/12/2026 15:50:00",
+            "value": 2
+          },
+          {
+            "date": "07/12/2026 14:40:00",
+            "value": 1
+          },
+          {
+            "date": "04/12/2026 13:40:00",
+            "value": 1
+          },
+          {
+            "date": "27/11/2026 13:15:00",
+            "value": 1
+          },
+          {
+            "date": "29/10/2026 19:00:00",
+            "value": 5
+          },
+          {
+            "date": "24/10/2026 17:05:00",
+            "value": 3
+          },
+          {
+            "date": "15/10/2026 15:40:00",
+            "value": 3
+          },
+          {
+            "date": "09/10/2026 15:50:00",
+            "value": 5
+          },
+          {
+            "date": "13/09/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "09/09/2026 17:55:00",
+            "value": 1
+          },
+          {
+            "date": "03/09/2026 17:55:00",
+            "value": 2
+          },
+          {
+            "date": "29/08/2026 18:05:00",
+            "value": 1
+          },
+          {
+            "date": "26/08/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "22/08/2026 18:10:00",
+            "value": 2
+          },
+          {
+            "date": "15/08/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "16/05/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "12/05/2026 18:20:00",
+            "value": 0
+          },
+          {
+            "date": "04/05/2026 20:00:00",
+            "value": 0
+          }
+        ]
+      },
+      "away": {
+        "mainLeague": "saudi pro league",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 1,
+        "concededHome": 1.8,
+        "scoredAway": 1.6,
+        "concededAway": 2,
+        "drawRate": 0.25,
+        "goals_history": [
+          {
+            "date": "15/12/2026 15:50:00",
+            "value": 1
+          },
+          {
+            "date": "12/12/2026 15:25:00",
+            "value": 1
+          },
+          {
+            "date": "05/12/2026 15:40:00",
+            "value": 6
+          },
+          {
+            "date": "28/11/2026 13:15:00",
+            "value": 0
+          },
+          {
+            "date": "29/10/2026 15:35:00",
+            "value": 2
+          },
+          {
+            "date": "22/10/2026 15:40:00",
+            "value": 2
+          },
+          {
+            "date": "19/10/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "15/10/2026 17:15:00",
+            "value": 2
+          },
+          {
+            "date": "10/10/2026 15:50:00",
+            "value": 1
+          },
+          {
+            "date": "11/09/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "08/09/2026 17:55:00",
+            "value": 1
+          },
+          {
+            "date": "05/09/2026 17:50:00",
+            "value": 0
+          },
+          {
+            "date": "30/08/2026 18:05:00",
+            "value": 1
+          },
+          {
+            "date": "24/08/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "21/08/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "13/08/2026 18:15:00",
+            "value": 2
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "14/05/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "09/05/2026 18:15:00",
+            "value": 2
+          },
+          {
+            "date": "02/05/2026 20:00:00",
+            "value": 0
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "15/12/2026 15:50:00",
+            "value": 6
+          },
+          {
+            "date": "12/12/2026 15:25:00",
+            "value": 2
+          },
+          {
+            "date": "05/12/2026 15:40:00",
+            "value": 2
+          },
+          {
+            "date": "28/11/2026 13:15:00",
+            "value": 1
+          },
+          {
+            "date": "29/10/2026 15:35:00",
+            "value": 4
+          },
+          {
+            "date": "22/10/2026 15:40:00",
+            "value": 2
+          },
+          {
+            "date": "19/10/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "15/10/2026 17:15:00",
+            "value": 3
+          },
+          {
+            "date": "10/10/2026 15:50:00",
+            "value": 1
+          },
+          {
+            "date": "11/09/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "08/09/2026 17:55:00",
+            "value": 0
+          },
+          {
+            "date": "05/09/2026 17:50:00",
+            "value": 0
+          },
+          {
+            "date": "30/08/2026 18:05:00",
+            "value": 1
+          },
+          {
+            "date": "24/08/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "21/08/2026 18:15:00",
+            "value": 1
+          },
+          {
+            "date": "13/08/2026 18:15:00",
+            "value": 1
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "14/05/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "09/05/2026 18:15:00",
+            "value": 2
+          },
+          {
+            "date": "02/05/2026 20:00:00",
+            "value": 3
+          }
+        ]
+      },
+      "model": {
+        "lambdaHome": 1.66,
+        "lambdaAway": 1.87,
+        "homeAttack": 0.83,
+        "homeDefense": 1.17,
+        "awayAttack": 1.12,
+        "awayDefense": 1.24,
+        "rho": -0.005,
+        "leagueBaseline": {
+          "homeGoals": 1.61,
+          "awayGoals": 1.43
+        }
+      }
+    }
+  },
+  {
+    "match": "Al-Ittihad vs Al-Taawoun",
+    "matchId": "17528439",
+    "homeTeam": "Al-Ittihad",
+    "awayTeam": "Al-Taawoun",
+    "season": "Saudi Pro League 26/27",
+    "bestBets": [
+      {
+        "bet": "Over 1.5",
+        "probability": 84.3,
+        "fairOdds": 1.19,
+        "confidence": "ELITE"
+      },
+      {
+        "bet": "Home or Draw",
+        "probability": 77.8,
+        "fairOdds": 1.29,
+        "confidence": "STRONG"
+      },
+      {
+        "bet": "Over 2.5",
+        "probability": 64.6,
+        "fairOdds": 1.55,
+        "confidence": "GOOD"
+      }
+    ],
+    "probabilities": {
+      "homeWin": 57.1,
+      "draw": 20.7,
+      "awayWin": 21.5,
+      "homeWinOrDraw": 77.8,
+      "awayWinOrDraw": 42.2,
+      "homeWinOrDraw15": 67,
+      "awayWinOrDraw15": 34.5,
+      "over15": 84.3,
+      "over25": 64.6,
+      "homeOver05": 87.4,
+      "awayOver05": 70.4,
+      "homeOver15": 62.1,
+      "awayOver15": 34.7,
+      "homeOver25": 35.1,
+      "awayOver25": 12.7,
+      "btts": 62,
+      "bttsNo": 37.3,
+      "homeCleanSheet": 28.9,
+      "awayCleanSheet": 11.9
+    },
+    "mostLikelyScore": "2-1",
+    "scoreProbability": 9.7,
+    "topScores": [
+      {
+        "score": "2-1",
+        "probability": 9.7
+      },
+      {
+        "score": "1-1",
+        "probability": 9.2
+      },
+      {
+        "score": "2-0",
+        "probability": 7.8
+      }
+    ],
+    "fairOdds": {
+      "home": "1.75",
+      "draw": "4.83",
+      "away": "4.65"
+    },
+    "indicators": {
+      "home": {
+        "mainLeague": "saudi pro league",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 1.9,
+        "concededHome": 1.6,
+        "scoredAway": 2,
+        "concededAway": 1.2,
+        "drawRate": 0.3,
+        "goals_history": [
+          {
+            "date": "21/12/2026 18:00:00",
+            "value": 4
+          },
+          {
+            "date": "17/12/2026 15:45:00",
+            "value": 2
+          },
+          {
+            "date": "11/12/2026 18:30:00",
+            "value": 1
+          },
+          {
+            "date": "04/12/2026 13:55:00",
+            "value": 2
+          },
+          {
+            "date": "27/11/2026 18:30:00",
+            "value": 1
+          },
+          {
+            "date": "30/10/2026 13:30:00",
+            "value": 1
+          },
+          {
+            "date": "23/10/2026 17:30:00",
+            "value": 2
+          },
+          {
+            "date": "20/10/2026 20:00:00",
+            "value": 4
+          },
+          {
+            "date": "10/10/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "11/09/2026 17:45:00",
+            "value": 3
+          },
+          {
+            "date": "08/09/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "05/09/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "29/08/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "24/08/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "21/08/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "15/08/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "17/05/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "14/05/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "10/05/2026 20:00:00",
+            "value": 2
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "21/12/2026 18:00:00",
+            "value": 4
+          },
+          {
+            "date": "17/12/2026 15:45:00",
+            "value": 0
+          },
+          {
+            "date": "11/12/2026 18:30:00",
+            "value": 1
+          },
+          {
+            "date": "04/12/2026 13:55:00",
+            "value": 2
+          },
+          {
+            "date": "27/11/2026 18:30:00",
+            "value": 0
+          },
+          {
+            "date": "30/10/2026 13:30:00",
+            "value": 1
+          },
+          {
+            "date": "23/10/2026 17:30:00",
+            "value": 0
+          },
+          {
+            "date": "20/10/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "10/10/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "11/09/2026 17:45:00",
+            "value": 1
+          },
+          {
+            "date": "08/09/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "05/09/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "29/08/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "24/08/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "21/08/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "15/08/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 5
+          },
+          {
+            "date": "17/05/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "14/05/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "10/05/2026 20:00:00",
+            "value": 1
+          }
+        ]
+      },
+      "away": {
+        "mainLeague": "saudi pro league",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 0.7,
+        "concededHome": 1.2,
+        "scoredAway": 1.1,
+        "concededAway": 1.8,
+        "drawRate": 0.35,
+        "goals_history": [
+          {
+            "date": "18/12/2026 15:45:00",
+            "value": 2
+          },
+          {
+            "date": "12/12/2026 13:40:00",
+            "value": 0
+          },
+          {
+            "date": "03/12/2026 15:45:00",
+            "value": 2
+          },
+          {
+            "date": "28/11/2026 18:30:00",
+            "value": 1
+          },
+          {
+            "date": "31/10/2026 14:30:00",
+            "value": 1
+          },
+          {
+            "date": "24/10/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "20/10/2026 17:10:00",
+            "value": 0
+          },
+          {
+            "date": "17/10/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "11/10/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "12/09/2026 17:50:00",
+            "value": 0
+          },
+          {
+            "date": "08/09/2026 17:55:00",
+            "value": 0
+          },
+          {
+            "date": "05/09/2026 17:55:00",
+            "value": 0
+          },
+          {
+            "date": "28/08/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "25/08/2026 18:10:00",
+            "value": 0
+          },
+          {
+            "date": "22/08/2026 18:10:00",
+            "value": 2
+          },
+          {
+            "date": "15/08/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 0
+          },
+          {
+            "date": "15/05/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "11/05/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "03/05/2026 18:00:00",
+            "value": 5
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "18/12/2026 15:45:00",
+            "value": 0
+          },
+          {
+            "date": "12/12/2026 13:40:00",
+            "value": 0
+          },
+          {
+            "date": "03/12/2026 15:45:00",
+            "value": 1
+          },
+          {
+            "date": "28/11/2026 18:30:00",
+            "value": 3
+          },
+          {
+            "date": "31/10/2026 14:30:00",
+            "value": 1
+          },
+          {
+            "date": "24/10/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "20/10/2026 17:10:00",
+            "value": 1
+          },
+          {
+            "date": "17/10/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "11/10/2026 20:00:00",
+            "value": 3
+          },
+          {
+            "date": "12/09/2026 17:50:00",
+            "value": 6
+          },
+          {
+            "date": "08/09/2026 17:55:00",
+            "value": 1
+          },
+          {
+            "date": "05/09/2026 17:55:00",
+            "value": 0
+          },
+          {
+            "date": "28/08/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "25/08/2026 18:10:00",
+            "value": 0
+          },
+          {
+            "date": "22/08/2026 18:10:00",
+            "value": 3
+          },
+          {
+            "date": "15/08/2026 18:15:00",
+            "value": 0
+          },
+          {
+            "date": "21/05/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "15/05/2026 20:00:00",
+            "value": 1
+          },
+          {
+            "date": "11/05/2026 20:00:00",
+            "value": 2
+          },
+          {
+            "date": "03/05/2026 18:00:00",
+            "value": 1
+          }
+        ]
+      },
+      "model": {
+        "lambdaHome": 2.13,
+        "lambdaAway": 1.23,
+        "homeAttack": 1.18,
+        "homeDefense": 1.12,
+        "awayAttack": 0.77,
+        "awayDefense": 1.12,
+        "rho": -0.005,
+        "leagueBaseline": {
+          "homeGoals": 1.61,
+          "awayGoals": 1.43
+        }
+      }
+    }
+  },
+  {
+    "match": "Auckland FC vs Adelaide United",
+    "matchId": "16541577",
+    "homeTeam": "Auckland FC",
+    "awayTeam": "Adelaide United",
+    "season": "A-League 26/27",
+    "bestBets": [
+      {
+        "bet": "Home or Draw",
+        "probability": 69.8,
+        "fairOdds": 1.43,
+        "confidence": "GOOD"
+      },
+      {
+        "bet": "Over 1.5",
+        "probability": 69.6,
+        "fairOdds": 1.44,
+        "confidence": "GOOD"
+      },
+      {
+        "bet": "Away or Draw",
+        "probability": 57.5,
+        "fairOdds": 1.74,
+        "confidence": "OK"
+      }
+    ],
+    "probabilities": {
+      "homeWin": 42.4,
+      "draw": 27.4,
+      "awayWin": 30.1,
+      "homeWinOrDraw": 69.8,
+      "awayWinOrDraw": 57.5,
+      "homeWinOrDraw15": 49,
+      "awayWinOrDraw15": 39,
+      "over15": 69.6,
+      "over25": 43.5,
+      "homeOver05": 73.7,
+      "awayOver05": 66.1,
+      "homeOver15": 38.6,
+      "awayOver15": 29.4,
+      "homeOver25": 15.1,
+      "awayOver25": 9.6,
+      "btts": 48.8,
+      "bttsNo": 51.2,
+      "homeCleanSheet": 33.9,
+      "awayCleanSheet": 26.2
+    },
+    "mostLikelyScore": "1-1",
+    "scoreProbability": 12.9,
+    "topScores": [
+      {
+        "score": "1-1",
+        "probability": 12.9
+      },
+      {
+        "score": "1-0",
+        "probability": 11.8
+      },
+      {
+        "score": "0-1",
+        "probability": 9.6
+      }
+    ],
+    "fairOdds": {
+      "home": "2.36",
+      "draw": "3.65",
+      "away": "3.32"
+    },
+    "indicators": {
+      "home": {
+        "mainLeague": "a league men",
+        "sampleSize": 20,
+        "homeSample": 11,
+        "awaySample": 9,
+        "scoredHome": 1.0909090909090908,
+        "concededHome": 1.0909090909090908,
+        "scoredAway": 1.8888888888888888,
+        "concededAway": 1.7777777777777777,
+        "drawRate": 0.45,
+        "goals_history": [
+          {
+            "date": "27/12/2026 08:00:00",
+            "value": 0
+          },
+          {
+            "date": "19/12/2026 05:00:00",
+            "value": 3
+          },
+          {
+            "date": "12/12/2026 05:00:00",
+            "value": 0
+          },
+          {
+            "date": "28/11/2026 09:40:00",
+            "value": 3
+          },
+          {
+            "date": "21/11/2026 05:00:00",
+            "value": 1
+          },
+          {
+            "date": "07/11/2026 05:00:00",
+            "value": 0
+          },
+          {
+            "date": "30/10/2026 10:00:00",
+            "value": 1
+          },
+          {
+            "date": "24/10/2026 08:00:00",
+            "value": 2
+          },
+          {
+            "date": "17/10/2026 06:00:00",
+            "value": 3
+          },
+          {
+            "date": "23/05/2026 10:10:00",
+            "value": 1
+          },
+          {
+            "date": "15/05/2026 11:35:00",
+            "value": 3
+          },
+          {
+            "date": "09/05/2026 08:00:00",
+            "value": 1
+          },
+          {
+            "date": "02/05/2026 07:00:00",
+            "value": 1
+          },
+          {
+            "date": "26/04/2026 07:00:00",
+            "value": 2
+          },
+          {
+            "date": "19/04/2026 05:00:00",
+            "value": 0
+          },
+          {
+            "date": "11/04/2026 07:00:00",
+            "value": 2
+          },
+          {
+            "date": "03/04/2026 10:35:00",
+            "value": 1
+          },
+          {
+            "date": "21/03/2026 03:00:00",
+            "value": 1
+          },
+          {
+            "date": "14/03/2026 07:00:00",
+            "value": 2
+          },
+          {
+            "date": "08/03/2026 03:00:00",
+            "value": 2
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "27/12/2026 08:00:00",
+            "value": 3
+          },
+          {
+            "date": "19/12/2026 05:00:00",
+            "value": 1
+          },
+          {
+            "date": "12/12/2026 05:00:00",
+            "value": 1
+          },
+          {
+            "date": "28/11/2026 09:40:00",
+            "value": 2
+          },
+          {
+            "date": "21/11/2026 05:00:00",
+            "value": 1
+          },
+          {
+            "date": "07/11/2026 05:00:00",
+            "value": 0
+          },
+          {
+            "date": "30/10/2026 10:00:00",
+            "value": 1
+          },
+          {
+            "date": "24/10/2026 08:00:00",
+            "value": 5
+          },
+          {
+            "date": "17/10/2026 06:00:00",
+            "value": 1
+          },
+          {
+            "date": "23/05/2026 10:10:00",
+            "value": 0
+          },
+          {
+            "date": "15/05/2026 11:35:00",
+            "value": 0
+          },
+          {
+            "date": "09/05/2026 08:00:00",
+            "value": 1
+          },
+          {
+            "date": "02/05/2026 07:00:00",
+            "value": 1
+          },
+          {
+            "date": "26/04/2026 07:00:00",
+            "value": 2
+          },
+          {
+            "date": "19/04/2026 05:00:00",
+            "value": 1
+          },
+          {
+            "date": "11/04/2026 07:00:00",
+            "value": 2
+          },
+          {
+            "date": "03/04/2026 10:35:00",
+            "value": 1
+          },
+          {
+            "date": "21/03/2026 03:00:00",
+            "value": 2
+          },
+          {
+            "date": "14/03/2026 07:00:00",
+            "value": 1
+          },
+          {
+            "date": "08/03/2026 03:00:00",
+            "value": 2
+          }
+        ]
+      },
+      "away": {
+        "mainLeague": "a league men",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 1.5,
+        "concededHome": 1.1,
+        "scoredAway": 1.4,
+        "concededAway": 1.9,
+        "drawRate": 0.4,
+        "goals_history": [
+          {
+            "date": "27/12/2026 10:00:00",
+            "value": 3
+          },
+          {
+            "date": "20/12/2026 09:00:00",
+            "value": 1
+          },
+          {
+            "date": "15/12/2026 09:30:00",
+            "value": 0
+          },
+          {
+            "date": "11/12/2026 09:40:00",
+            "value": 0
+          },
+          {
+            "date": "06/12/2026 03:00:00",
+            "value": 1
+          },
+          {
+            "date": "20/11/2026 09:40:00",
+            "value": 2
+          },
+          {
+            "date": "08/11/2026 07:00:00",
+            "value": 2
+          },
+          {
+            "date": "01/11/2026 09:00:00",
+            "value": 0
+          },
+          {
+            "date": "25/10/2026 05:00:00",
+            "value": 1
+          },
+          {
+            "date": "15/05/2026 11:35:00",
+            "value": 0
+          },
+          {
+            "date": "09/05/2026 08:00:00",
+            "value": 1
+          },
+          {
+            "date": "26/04/2026 09:30:00",
+            "value": 2
+          },
+          {
+            "date": "19/04/2026 07:30:00",
+            "value": 3
+          },
+          {
+            "date": "11/04/2026 09:00:00",
+            "value": 1
+          },
+          {
+            "date": "03/04/2026 10:35:00",
+            "value": 1
+          },
+          {
+            "date": "20/03/2026 09:35:00",
+            "value": 4
+          },
+          {
+            "date": "14/03/2026 05:00:00",
+            "value": 1
+          },
+          {
+            "date": "06/03/2026 09:35:00",
+            "value": 1
+          },
+          {
+            "date": "27/02/2026 09:35:00",
+            "value": 1
+          },
+          {
+            "date": "20/02/2026 09:35:00",
+            "value": 4
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "27/12/2026 10:00:00",
+            "value": 0
+          },
+          {
+            "date": "20/12/2026 09:00:00",
+            "value": 1
+          },
+          {
+            "date": "15/12/2026 09:30:00",
+            "value": 1
+          },
+          {
+            "date": "11/12/2026 09:40:00",
+            "value": 1
+          },
+          {
+            "date": "06/12/2026 03:00:00",
+            "value": 2
+          },
+          {
+            "date": "20/11/2026 09:40:00",
+            "value": 4
+          },
+          {
+            "date": "08/11/2026 07:00:00",
+            "value": 2
+          },
+          {
+            "date": "01/11/2026 09:00:00",
+            "value": 4
+          },
+          {
+            "date": "25/10/2026 05:00:00",
+            "value": 2
+          },
+          {
+            "date": "15/05/2026 11:35:00",
+            "value": 3
+          },
+          {
+            "date": "09/05/2026 08:00:00",
+            "value": 1
+          },
+          {
+            "date": "26/04/2026 09:30:00",
+            "value": 1
+          },
+          {
+            "date": "19/04/2026 07:30:00",
+            "value": 1
+          },
+          {
+            "date": "11/04/2026 09:00:00",
+            "value": 1
+          },
+          {
+            "date": "03/04/2026 10:35:00",
+            "value": 1
+          },
+          {
+            "date": "20/03/2026 09:35:00",
+            "value": 2
+          },
+          {
+            "date": "14/03/2026 05:00:00",
+            "value": 1
+          },
+          {
+            "date": "06/03/2026 09:35:00",
+            "value": 1
+          },
+          {
+            "date": "27/02/2026 09:35:00",
+            "value": 1
+          },
+          {
+            "date": "20/02/2026 09:35:00",
+            "value": 0
+          }
+        ]
+      },
+      "model": {
+        "lambdaHome": 1.34,
+        "lambdaAway": 1.08,
+        "homeAttack": 0.7,
+        "homeDefense": 0.77,
+        "awayAttack": 0.99,
+        "awayDefense": 1.23,
+        "rho": -0.005,
+        "leagueBaseline": {
+          "homeGoals": 1.55,
+          "awayGoals": 1.41
+        }
+      }
+    }
+  },
+  {
+    "match": "Western Sydney Wanderers vs Macarthur FC",
+    "matchId": "16541578",
+    "homeTeam": "Western Sydney Wanderers",
+    "awayTeam": "Macarthur FC",
+    "season": "A-League 26/27",
+    "bestBets": [
+      {
+        "bet": "Over 1.5",
+        "probability": 89,
+        "fairOdds": 1.12,
+        "confidence": "ELITE"
+      },
+      {
+        "bet": "Over 2.5",
+        "probability": 73.2,
+        "fairOdds": 1.37,
+        "confidence": "STRONG"
+      },
+      {
+        "bet": "BTTS",
+        "probability": 72.1,
+        "fairOdds": 1.39,
+        "confidence": "STRONG"
+      }
+    ],
+    "probabilities": {
+      "homeWin": 44.3,
+      "draw": 21,
+      "awayWin": 33.9,
+      "homeWinOrDraw": 65.3,
+      "awayWinOrDraw": 54.9,
+      "homeWinOrDraw15": 58.8,
+      "awayWinOrDraw15": 49,
+      "over15": 89,
+      "over25": 73.2,
+      "homeOver05": 86.6,
+      "awayOver05": 82.6,
+      "homeOver15": 60.4,
+      "awayOver15": 52.9,
+      "homeOver25": 33.5,
+      "awayOver25": 26.3,
+      "btts": 72.1,
+      "bttsNo": 27.1,
+      "homeCleanSheet": 16.6,
+      "awayCleanSheet": 12.6
+    },
+    "mostLikelyScore": "2-1",
+    "scoreProbability": 8.1,
+    "topScores": [
+      {
+        "score": "2-1",
+        "probability": 8.1
+      },
+      {
+        "score": "1-1",
+        "probability": 7.9
+      },
+      {
+        "score": "2-2",
+        "probability": 7.2
+      }
+    ],
+    "fairOdds": {
+      "home": "2.26",
+      "draw": "4.76",
+      "away": "2.95"
+    },
+    "indicators": {
+      "home": {
+        "mainLeague": "a league men",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 2,
+        "concededHome": 2.3,
+        "scoredAway": 1.4,
+        "concededAway": 1.4,
+        "drawRate": 0.25,
+        "goals_history": [
+          {
+            "date": "26/12/2026 09:40:00",
+            "value": 4
+          },
+          {
+            "date": "19/12/2026 07:00:00",
+            "value": 3
+          },
+          {
+            "date": "13/12/2026 09:00:00",
+            "value": 1
+          },
+          {
+            "date": "05/12/2026 09:40:00",
+            "value": 1
+          },
+          {
+            "date": "20/11/2026 09:40:00",
+            "value": 4
+          },
+          {
+            "date": "07/11/2026 09:40:00",
+            "value": 1
+          },
+          {
+            "date": "31/10/2026 09:40:00",
+            "value": 0
+          },
+          {
+            "date": "24/10/2026 08:00:00",
+            "value": 5
+          },
+          {
+            "date": "16/10/2026 11:00:00",
+            "value": 0
+          },
+          {
+            "date": "25/04/2026 11:35:00",
+            "value": 0
+          },
+          {
+            "date": "18/04/2026 07:00:00",
+            "value": 1
+          },
+          {
+            "date": "11/04/2026 11:35:00",
+            "value": 0
+          },
+          {
+            "date": "04/04/2026 10:35:00",
+            "value": 0
+          },
+          {
+            "date": "20/03/2026 09:35:00",
+            "value": 2
+          },
+          {
+            "date": "13/03/2026 09:00:00",
+            "value": 2
+          },
+          {
+            "date": "07/03/2026 07:00:00",
+            "value": 1
+          },
+          {
+            "date": "28/02/2026 09:35:00",
+            "value": 4
+          },
+          {
+            "date": "22/02/2026 07:00:00",
+            "value": 2
+          },
+          {
+            "date": "13/02/2026 09:35:00",
+            "value": 2
+          },
+          {
+            "date": "07/02/2026 09:35:00",
+            "value": 1
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "26/12/2026 09:40:00",
+            "value": 2
+          },
+          {
+            "date": "19/12/2026 07:00:00",
+            "value": 0
+          },
+          {
+            "date": "13/12/2026 09:00:00",
+            "value": 6
+          },
+          {
+            "date": "05/12/2026 09:40:00",
+            "value": 0
+          },
+          {
+            "date": "20/11/2026 09:40:00",
+            "value": 2
+          },
+          {
+            "date": "07/11/2026 09:40:00",
+            "value": 2
+          },
+          {
+            "date": "31/10/2026 09:40:00",
+            "value": 0
+          },
+          {
+            "date": "24/10/2026 08:00:00",
+            "value": 2
+          },
+          {
+            "date": "16/10/2026 11:00:00",
+            "value": 0
+          },
+          {
+            "date": "25/04/2026 11:35:00",
+            "value": 2
+          },
+          {
+            "date": "18/04/2026 07:00:00",
+            "value": 2
+          },
+          {
+            "date": "11/04/2026 11:35:00",
+            "value": 2
+          },
+          {
+            "date": "04/04/2026 10:35:00",
+            "value": 3
+          },
+          {
+            "date": "20/03/2026 09:35:00",
+            "value": 4
+          },
+          {
+            "date": "13/03/2026 09:00:00",
+            "value": 2
+          },
+          {
+            "date": "07/03/2026 07:00:00",
+            "value": 2
+          },
+          {
+            "date": "28/02/2026 09:35:00",
+            "value": 0
+          },
+          {
+            "date": "22/02/2026 07:00:00",
+            "value": 3
+          },
+          {
+            "date": "13/02/2026 09:35:00",
+            "value": 2
+          },
+          {
+            "date": "07/02/2026 09:35:00",
+            "value": 1
+          }
+        ]
+      },
+      "away": {
+        "mainLeague": "a league men",
+        "sampleSize": 20,
+        "homeSample": 10,
+        "awaySample": 10,
+        "scoredHome": 1.7,
+        "concededHome": 1.7,
+        "scoredAway": 1.1,
+        "concededAway": 1.6,
+        "drawRate": 0.25,
+        "goals_history": [
+          {
+            "date": "28/12/2026 09:00:00",
+            "value": 1
+          },
+          {
+            "date": "21/12/2026 09:00:00",
+            "value": 2
+          },
+          {
+            "date": "11/12/2026 09:40:00",
+            "value": 1
+          },
+          {
+            "date": "27/11/2026 09:40:00",
+            "value": 2
+          },
+          {
+            "date": "22/11/2026 03:00:00",
+            "value": 2
+          },
+          {
+            "date": "08/11/2026 05:00:00",
+            "value": 1
+          },
+          {
+            "date": "31/10/2026 09:40:00",
+            "value": 0
+          },
+          {
+            "date": "24/10/2026 06:00:00",
+            "value": 1
+          },
+          {
+            "date": "17/10/2026 08:00:00",
+            "value": 2
+          },
+          {
+            "date": "24/04/2026 11:35:00",
+            "value": 4
+          },
+          {
+            "date": "19/04/2026 07:30:00",
+            "value": 1
+          },
+          {
+            "date": "12/04/2026 11:00:00",
+            "value": 1
+          },
+          {
+            "date": "02/04/2026 10:35:00",
+            "value": 3
+          },
+          {
+            "date": "21/03/2026 03:00:00",
+            "value": 2
+          },
+          {
+            "date": "15/03/2026 09:00:00",
+            "value": 1
+          },
+          {
+            "date": "04/03/2026 09:00:00",
+            "value": 1
+          },
+          {
+            "date": "28/02/2026 09:35:00",
+            "value": 0
+          },
+          {
+            "date": "22/02/2026 08:00:00",
+            "value": 0
+          },
+          {
+            "date": "06/02/2026 09:35:00",
+            "value": 2
+          },
+          {
+            "date": "30/01/2026 10:05:00",
+            "value": 1
+          }
+        ],
+        "conceded_history": [
+          {
+            "date": "28/12/2026 09:00:00",
+            "value": 1
+          },
+          {
+            "date": "21/12/2026 09:00:00",
+            "value": 3
+          },
+          {
+            "date": "11/12/2026 09:40:00",
+            "value": 0
+          },
+          {
+            "date": "27/11/2026 09:40:00",
+            "value": 0
+          },
+          {
+            "date": "22/11/2026 03:00:00",
+            "value": 1
+          },
+          {
+            "date": "08/11/2026 05:00:00",
+            "value": 2
+          },
+          {
+            "date": "31/10/2026 09:40:00",
+            "value": 0
+          },
+          {
+            "date": "24/10/2026 06:00:00",
+            "value": 1
+          },
+          {
+            "date": "17/10/2026 08:00:00",
+            "value": 1
+          },
+          {
+            "date": "24/04/2026 11:35:00",
+            "value": 0
+          },
+          {
+            "date": "19/04/2026 07:30:00",
+            "value": 3
+          },
+          {
+            "date": "12/04/2026 11:00:00",
+            "value": 3
+          },
+          {
+            "date": "02/04/2026 10:35:00",
+            "value": 2
+          },
+          {
+            "date": "21/03/2026 03:00:00",
+            "value": 1
+          },
+          {
+            "date": "15/03/2026 09:00:00",
+            "value": 4
+          },
+          {
+            "date": "04/03/2026 09:00:00",
+            "value": 3
+          },
+          {
+            "date": "28/02/2026 09:35:00",
+            "value": 4
+          },
+          {
+            "date": "22/02/2026 08:00:00",
+            "value": 1
+          },
+          {
+            "date": "06/02/2026 09:35:00",
+            "value": 2
+          },
+          {
+            "date": "30/01/2026 10:05:00",
+            "value": 1
+          }
+        ]
+      },
+      "model": {
+        "lambdaHome": 2.07,
+        "lambdaAway": 1.79,
+        "homeAttack": 1.29,
+        "homeDefense": 1.63,
+        "awayAttack": 0.78,
+        "awayDefense": 1.03,
+        "rho": -0.005,
+        "leagueBaseline": {
+          "homeGoals": 1.55,
+          "awayGoals": 1.41
         }
       }
     }
